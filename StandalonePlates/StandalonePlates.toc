@@ -1,0 +1,66 @@
+## Interface: 30300
+## Title: StandalonePlates
+## Author: Original: Elv, Bunny | Standalone Port: cdmichaelb
+## Version: 1.0.0
+## Notes: Standalone nameplate addon forked from ElvUI NamePlates
+## SavedVariables: StandalonePlatesDB
+## SavedVariablesPerCharacter: StandalonePlatesPrivateDB
+## OptionalDeps: LibSharedMedia, Masque, DBM, BigWigs
+
+# Core Engine (must load first)
+Init.lua
+
+# Libraries (loaded via Init.lua)
+Libraries\Load_Libraries.xml
+
+# Locales
+Locales\Load_Locales.xml
+
+# Core Systems
+Core\Database.lua
+Core\Media.lua
+Core\Toolkit.lua
+Core\Colors.lua
+Core\Tags.lua
+
+# Settings Defaults
+Settings\Defaults.lua
+Settings\Filters.lua
+
+# Main Modules
+Modules\NamePlates.lua
+Modules\StyleFilter.lua
+
+# Elements
+Elements\Auras.lua
+Elements\BossMods.lua
+Elements\CastBar.lua
+Elements\ClassPower.lua
+Elements\ComboPoints.lua
+Elements\CutawayHealth.lua
+Elements\Elite.lua
+Elements\Glow.lua
+Elements\HealerIcon.lua
+Elements\Health.lua
+Elements\HealthBar.lua
+Elements\Highlight.lua
+Elements\IconFrame.lua
+Elements\Level.lua
+Elements\Name.lua
+Elements\Plugins.lua
+Elements\Portraits.lua
+Elements\Power.lua
+Elements\PvP.lua
+Elements\RaidIcon.lua
+Elements\RaidTargetIndicator.lua
+Elements\Tags.lua
+Elements\Threat.lua
+
+# Plugins
+Plugins\ClassificationIndicator.lua
+Plugins\Highlight.lua
+Plugins\QuestIcons.lua
+Plugins\TargetIndicator.lua
+
+# Options UI
+Options\Config.lua
